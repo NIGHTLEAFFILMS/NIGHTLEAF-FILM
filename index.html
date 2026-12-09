@@ -5,9 +5,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#07100a">
-  <meta name="description" content="NIGHTLEAF FILM creates premium cinematic book trailers and professional video marketing for authors. Transform your manuscript into a captivating visual experience designed to attract readers and bring stories to life.">
 
-  <title>Premium Book Trailer Production &amp; Cinematic Story Marketing | NIGHTLEAF FILM</title>
+  <title>NIGHTLEAF FILM | Cinematic Book Trailers & Book Marketing</title>
+  <meta name="description" content="NIGHTLEAF FILM creates cinematic book trailers, visual proof-of-concept reels, pitch decks and promotional materials for authors and independent writers.">
+  <meta name="author" content="NIGHTLEAF FILM">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://nightleaffilms.github.io/NIGHTLEAF-FILM/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NIGHTLEAF FILM | Where Stories Find Their Cinematic Voice">
+  <meta property="og:description" content="Beyond the manuscript. Beyond the marketplace. Into the minds of readers.">
+  <meta property="og:url" content="https://nightleaffilms.github.io/NIGHTLEAF-FILM/">
+  <meta property="og:site_name" content="NIGHTLEAF FILM">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,51 +27,54 @@
 </head>
 
 <body>
-  <!-- CINEMATIC WELCOME SCREEN -->
-  <div class="welcome-screen" id="welcomeScreen">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="welcome-screen" id="welcomeScreen" aria-hidden="true">
     <div class="welcome-content">
       <span>WELCOME TO</span>
       <h1>NIGHTLEAF FILM</h1>
     </div>
   </div>
 
-  <div class="background"></div>
-  <div class="stars" id="stars"></div>
+  <div class="background" aria-hidden="true"></div>
+  <div class="stars" id="stars" aria-hidden="true"></div>
 
   <header class="header">
-    <a href="#home" class="logo">
+    <a href="#home" class="logo" aria-label="NIGHTLEAF FILM home">
       <span class="logo-leaf">✦</span> NIGHTLEAF <span>FILM</span>
     </a>
 
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+    <button class="menu-toggle" id="menuToggle"
+      type="button"
+      aria-label="Open navigation"
+      aria-controls="navigation"
+      aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
 
-    <nav class="navigation" id="navigation">
+    <nav class="navigation" id="navigation" aria-label="Main navigation">
       <a href="#home">Home</a>
+      <a href="#about">About</a>
       <a href="#services">Services</a>
+      <a href="#how-we-work">How We Work</a>
       <a href="#portfolio">Portfolio</a>
       <a href="#pricing">Pricing</a>
-      <a href="#about">About</a>
       <a href="#testimonials">Testimonials</a>
+      <a href="#faq">FAQs</a>
       <a href="#contact" class="nav-cta">Let's Talk ↗</a>
     </nav>
   </header>
 
-  <main>
-    <!-- HERO -->
+  <main id="main">
     <section class="hero" id="home">
       <div class="hero-content reveal">
         <span class="eyebrow">THE ART OF CINEMATIC STORYTELLING</span>
 
-        <h1>
-          Your Story Deserves
-          <span class="gold-text">The Spotlight.</span>
-        </h1>
+        <h1>Your Story Deserves <span class="gold-text">The Spotlight.</span></h1>
 
         <p class="hero-description">
           Your imagination deserves to be seen, not just read.
-          We transform extraordinary books into captivating cinematic
+          We transform extraordinary books into captivating visual
           experiences that stir emotions, spark curiosity and leave
           readers wanting more.
         </p>
@@ -88,7 +100,6 @@
       </div>
     </section>
 
-    <!-- INTRODUCTION -->
     <section class="intro section">
       <div class="narrow reveal">
         <span class="eyebrow">WELCOME TO NIGHTLEAF FILM</span>
@@ -102,7 +113,35 @@
       </div>
     </section>
 
-    <!-- SERVICES -->
+    <section class="section" id="about">
+      <div class="about-grid">
+        <div class="reveal">
+          <span class="eyebrow">THE STORY BEHIND THE STUDIO</span>
+          <h2>More Than Film.<br><span class="gold-text">A Love for Stories.</span></h2>
+        </div>
+
+        <div class="about-copy reveal">
+          <p>
+            NIGHTLEAF FILM was born from a fascination with the worlds
+            authors create and the emotions their stories leave behind.
+          </p>
+          <p>
+            We believe every book carries a universe waiting to be explored.
+            Our vision is to bridge the space between written imagination
+            and visual storytelling, transforming the heart of a story
+            into a cinematic experience.
+          </p>
+          <p>
+            We exist to help authors capture attention, awaken curiosity
+            and give their stories a chance to shine beyond the page.
+          </p>
+          <p class="about-signature">
+            NIGHTLEAF FILM — Where Stories Find Their Cinematic Voice.
+          </p>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="services">
       <div class="section-heading reveal">
         <span class="eyebrow">WHAT WE BRING TO LIFE</span>
@@ -121,27 +160,26 @@
         <article class="service-card reveal">
           <span class="number">02</span>
           <div class="service-icon">◇</div>
-          <h3>Book Marketing Promotion</h3>
-          <p>Present your book through creative promotional content designed to capture attention and build curiosity.</p>
+          <h3>Visual POC Reels</h3>
+          <p>Short proof-of-concept reels that introduce the atmosphere, characters and visual direction of your story.</p>
         </article>
 
         <article class="service-card reveal">
           <span class="number">03</span>
           <div class="service-icon">✦</div>
-          <h3>Character Storytelling</h3>
-          <p>Bring your unforgettable characters, defining moments and emotional worlds into the spotlight.</p>
+          <h3>Cinematic Pitch Decks</h3>
+          <p>Present your story through a carefully designed visual concept that communicates its world and creative direction.</p>
         </article>
 
         <article class="service-card reveal">
           <span class="number">04</span>
           <div class="service-icon">✺</div>
-          <h3>Author Visual Branding</h3>
-          <p>Give your creative identity a distinctive visual presence that readers can remember.</p>
+          <h3>Book Marketing Graphics</h3>
+          <p>Promotional visuals and creative materials that give your book a distinctive visual presence.</p>
         </article>
       </div>
     </section>
 
-    <!-- GENRES -->
     <section class="genre-section section">
       <div class="narrow reveal">
         <span class="eyebrow">EVERY GENRE HAS A WORLD</span>
@@ -165,71 +203,125 @@
       </div>
     </section>
 
-    <!-- PORTFOLIO -->
+    <section class="section how-section" id="how-we-work">
+      <div class="section-heading reveal">
+        <span class="eyebrow">FROM MANUSCRIPT TO VISUAL STORY</span>
+        <h2>How We <span class="gold-text">Work.</span></h2>
+        <p>A clear creative process that keeps your story at the centre of every decision.</p>
+      </div>
+
+      <div class="process-grid">
+        <article class="process-card reveal">
+          <span class="number">01</span>
+          <h3>Share Your Story</h3>
+          <p>Tell us about your book, your goals and the kind of visual experience you have in mind.</p>
+        </article>
+
+        <article class="process-card reveal">
+          <span class="number">02</span>
+          <h3>Creative Direction</h3>
+          <p>We discuss the concept, style and details needed to shape the project around your story.</p>
+        </article>
+
+        <article class="process-card reveal">
+          <span class="number">03</span>
+          <h3>Production</h3>
+          <p>Once the project details are agreed, we begin developing the visual presentation.</p>
+        </article>
+
+        <article class="process-card reveal">
+          <span class="number">04</span>
+          <h3>Final Presentation</h3>
+          <p>Your completed visual asset is prepared for you according to the agreed project requirements.</p>
+        </article>
+      </div>
+    </section>
+
     <section class="section portfolio-section" id="portfolio">
       <div class="section-heading reveal">
         <span class="eyebrow">A GLIMPSE INTO OUR CREATIVE WORLD</span>
         <h2>Stories Deserve <span class="gold-text">The Spotlight.</span></h2>
-        <p>Discover the magic of turning written imagination into moving pictures.</p>
+        <p>Explore selected visual storytelling projects from NIGHTLEAF FILM.</p>
       </div>
 
       <div class="portfolio-video-grid">
-
         <article class="portfolio-video-card reveal">
           <div class="portfolio-video">
-            <iframe
-              src="https://www.youtube-nocookie.com/embed/sERqBZIrIho"
-              title="NIGHTLEAF FILM cinematic trailer one"
+            <iframe src="https://www.youtube-nocookie.com/embed/QFIMtZH51IY"
+              title="ACTUAL INNOCENCE by NIGHTLEAF FILM"
               loading="lazy"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen>
-            </iframe>
+              allowfullscreen></iframe>
+          </div>
+          <div class="portfolio-info">
+            <h3>ACTUAL INNOCENCE</h3>
+            <p>A visual storytelling presentation by NIGHTLEAF FILM.</p>
+          </div>
+        </article>
+
+        <article class="portfolio-video-card reveal">
+          <div class="portfolio-video">
+            <iframe src="https://www.youtube-nocookie.com/embed/sERqBZIrIho"
+              title="NIGHTLEAF FILM portfolio project"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen></iframe>
           </div>
           <div class="portfolio-info">
             <h3>A Cinematic Storytelling Experience</h3>
-            <p>Discover the power of visual storytelling with NIGHTLEAF FILM.</p>
+            <p>A visual presentation from the NIGHTLEAF FILM portfolio.</p>
           </div>
         </article>
 
         <article class="portfolio-video-card reveal">
           <div class="portfolio-video">
-            <iframe
-              src="https://www.youtube-nocookie.com/embed/z6zofJ2-myY"
-              title="NIGHTLEAF FILM cinematic trailer two"
+            <iframe src="https://www.youtube-nocookie.com/embed/S4vyle0Wek8"
+              title="NIGHTLEAF FILM portfolio project"
               loading="lazy"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen>
-            </iframe>
+              allowfullscreen></iframe>
           </div>
           <div class="portfolio-info">
             <h3>A Story Worth Discovering</h3>
-            <p>A cinematic book trailer by NIGHTLEAF FILM.</p>
+            <p>A visual presentation from the NIGHTLEAF FILM portfolio.</p>
           </div>
         </article>
 
         <article class="portfolio-video-card reveal">
           <div class="portfolio-video">
-            <iframe
-              src="https://www.youtube-nocookie.com/embed/2M5_Febv8BY"
-              title="NIGHTLEAF FILM cinematic trailer three"
+            <iframe src="https://www.youtube-nocookie.com/embed/z6zofJ2-myY"
+              title="NIGHTLEAF FILM portfolio project"
               loading="lazy"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen>
-            </iframe>
+              allowfullscreen></iframe>
           </div>
           <div class="portfolio-info">
             <h3>A Story Brought to Life</h3>
-            <p>A cinematic book trailer by NIGHTLEAF FILM.</p>
+            <p>A visual presentation from the NIGHTLEAF FILM portfolio.</p>
           </div>
         </article>
 
+        <article class="portfolio-video-card reveal">
+          <div class="portfolio-video">
+            <iframe src="https://www.youtube-nocookie.com/embed/2M5_Febv8BY"
+              title="NIGHTLEAF FILM portfolio project"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen></iframe>
+          </div>
+          <div class="portfolio-info">
+            <h3>Another Visual Story</h3>
+            <p>A visual presentation from the NIGHTLEAF FILM portfolio.</p>
+          </div>
+        </article>
       </div>
     </section>
 
-    <!-- PRICING -->
     <section class="section pricing-section" id="pricing">
       <div class="section-heading reveal">
         <span class="eyebrow">INVEST IN YOUR STORY</span>
@@ -273,8 +365,8 @@
 
         <article class="price-card hollywood-card reveal">
           <span class="plan-name">THE ULTIMATE EXPERIENCE</span>
-          <h3>Full Cinematic &amp; Hollywood Experience</h3>
-          <div class="price">$1,500.00</div>
+          <h3>Full Cinematic and Hollywood Experience</h3>
+          <div class="price">$1,500</div>
           <p>A grand, cinematic approach to presenting your story.</p>
           <a href="#contact" class="price-link">LET'S CREATE ↗</a>
         </article>
@@ -283,7 +375,6 @@
       <p class="pricing-note">Contact us to discuss your project and package requirements.</p>
     </section>
 
-    <!-- BRAND STATEMENT -->
     <section class="statement-section">
       <div class="statement-inner reveal">
         <span class="eyebrow">YOUR WORDS. OUR VISION.</span>
@@ -293,35 +384,6 @@
       </div>
     </section>
 
-    <!-- ABOUT -->
-    <section class="section about-section" id="about">
-      <div class="about-grid">
-        <div class="reveal">
-          <span class="eyebrow">THE STORY BEHIND THE STUDIO</span>
-          <h2>More Than Film.<br><span class="gold-text">A Love for Stories.</span></h2>
-        </div>
-
-        <div class="about-copy reveal">
-          <p>
-            NIGHTLEAF FILM was born from a fascination with the worlds
-            authors create and the emotions their stories leave behind.
-          </p>
-          <p>
-            We believe every book carries a universe waiting to be explored.
-            Our vision is to bridge the space between written imagination
-            and visual storytelling, transforming the heart of a story
-            into a cinematic experience.
-          </p>
-          <p>
-            We exist to help authors capture attention, awaken curiosity
-            and give their stories a chance to shine beyond the page.
-          </p>
-          <p class="about-signature">NIGHTLEAF FILM — Where Stories Find Their Cinematic Voice.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- WHY CHOOSE US -->
     <section class="section why-section">
       <div class="section-heading reveal">
         <span class="eyebrow">THE NIGHTLEAF DIFFERENCE</span>
@@ -347,7 +409,6 @@
       </div>
     </section>
 
-    <!-- TESTIMONIALS -->
     <section class="section testimonials-section" id="testimonials">
       <div class="section-heading reveal">
         <span class="eyebrow">WORDS FROM AUTHORS</span>
@@ -357,10 +418,7 @@
       <div class="testimonial-grid">
         <article class="testimonial-card reveal">
           <div class="quote-mark">“</div>
-          <p>
-            Wow, this trailer is terrific. All I can say is wow.
-            I am gonna watch it again, as far as posting it!
-          </p>
+          <p>Wow, this trailer is terrific. All I can say is wow. I am gonna watch it again, as far as posting it!</p>
           <div class="author">
             <strong>Wendy Barker</strong>
             <span>Memoir author of <em>A Stubborn Willful Girl</em></span>
@@ -378,81 +436,108 @@
       </div>
     </section>
 
-    <!-- CONTACT -->
+    <section class="section faq-section" id="faq">
+      <div class="section-heading reveal">
+        <span class="eyebrow">A FEW THINGS YOU MAY WANT TO KNOW</span>
+        <h2>Frequently Asked <span class="gold-text">Questions.</span></h2>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item reveal">
+          <summary>What does NIGHTLEAF FILM create?</summary>
+          <p>We create cinematic book trailers, Visual POC Reels, cinematic pitch decks and promotional graphics for authors and books.</p>
+        </details>
+
+        <details class="faq-item reveal">
+          <summary>How do I get started?</summary>
+          <p>Use the enquiry form below to tell us about your book, the service you are interested in and your project goals.</p>
+        </details>
+
+        <details class="faq-item reveal">
+          <summary>What information should I provide?</summary>
+          <p>Your book title, genre, a short synopsis and any creative direction or reference material you would like us to consider are useful starting points.</p>
+        </details>
+
+        <details class="faq-item reveal">
+          <summary>How much does a project cost?</summary>
+          <p>Our listed cinematic packages range from $175.99 to $1,500. The appropriate option depends on the duration and experience you select.</p>
+        </details>
+
+        <details class="faq-item reveal">
+          <summary>Can I contact someone directly?</summary>
+          <p>Yes. Choose NIGHTLEAF FILM or Marcus in the contact form to direct your enquiry to the appropriate inbox. You can also use the email links below.</p>
+        </details>
+      </div>
+    </section>
+
     <section class="section contact-section" id="contact">
       <div class="contact-inner reveal">
         <span class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</span>
         <h2>Let's Bring <span class="gold-text">Your Story to Life.</span></h2>
         <p>
           Have a manuscript, synopsis or an idea for your next book trailer?
-          We'd love to hear what you're creating.
+          Tell us what you're creating. We'd love to hear from you.
         </p>
 
-        <a class="button button-gold" href="mailto:info.nightleaffilm@gmail.com">
-          CONTACT NIGHTLEAF FILM ↗
-        </a>
+        <form class="contact-form"
+          id="contactForm"
+          action="https://formspree.io/f/xnpvjpav"
+          method="POST">
+
+          <label for="contactRecipient">Who would you like to contact?</label>
+          <select id="contactRecipient" name="recipient" required>
+            <option value="nightleaf">NIGHTLEAF FILM — Studio enquiries</option>
+            <option value="marcus">Marcus — Direct enquiries</option>
+          </select>
+
+          <label for="visitorName">Your name</label>
+          <input type="text" id="visitorName" name="name" placeholder="Enter your name" autocomplete="name" required>
+
+          <label for="visitorEmail">Email address</label>
+          <input type="email" id="visitorEmail" name="email" placeholder="Enter your email address" autocomplete="email" required>
+
+          <label for="serviceInterest">Service you're interested in</label>
+          <select id="serviceInterest" name="service" required>
+            <option value="">Select a service</option>
+            <option>Cinematic Book Trailer</option>
+            <option>Visual POC Reel</option>
+            <option>Cinematic Pitch Deck</option>
+            <option>Book Marketing Graphics</option>
+            <option>Other / Not sure yet</option>
+          </select>
+
+          <label for="projectMessage">Tell us about your project</label>
+          <textarea id="projectMessage" name="message" rows="6" placeholder="Share your book title, genre, project idea and any details you think we should know." required></textarea>
+
+          <input type="hidden" name="_subject" value="New enquiry from NIGHTLEAF FILM website">
+
+          <button type="submit" class="button button-gold form-submit">SEND YOUR ENQUIRY ↗</button>
+          <p class="form-note">Your enquiry will be directed to the contact destination you select above.</p>
+        </form>
 
         <div class="contact-emails">
-          <span>CONNECT WITH NIGHTLEAF FILM</span>
+          <span>OR CONTACT US DIRECTLY</span>
+          <a href="mailto:info.nightleaffilm@gmail.com">info.nightleaffilm@gmail.com</a>
+          <a href="mailto:info.marcusvance095@gmail.com">info.marcusvance095@gmail.com</a>
 
+          <span class="social-heading">CONNECT WITH NIGHTLEAF FILM</span>
           <div class="social-icons">
-            <a href="https://www.tiktok.com/@nightleaf.film" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok">
-              <span class="social-symbol">♪</span>
-            </a>
-
-            <a href="https://x.com/NIGHTLEAFFILM" target="_blank" rel="noopener noreferrer" aria-label="X" title="X">
-              <span class="social-symbol">𝕏</span>
-            </a>
-
-            <a href="https://web.facebook.com/profile.php?id=61593019433507" target="_blank" rel="noopener noreferrer" aria-label="Facebook page one" title="Facebook page one">
-              <span class="social-symbol">f</span>
-            </a>
-
-            <a href="https://web.facebook.com/profile.php?id=61596898580310" target="_blank" rel="noopener noreferrer" aria-label="Facebook page two" title="Facebook page two">
-              <span class="social-symbol">f</span>
-            </a>
-
-            <a href="https://www.youtube.com/channel/UCmuXEZslzyZB_QgDQKiCpJQ" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube">
-              <span class="social-symbol">▶</span>
-            </a>
-
-            <a href="mailto:info.nightleaffilm@gmail.com" aria-label="Email NIGHTLEAF FILM" title="Email NIGHTLEAF FILM">
-              <span class="social-symbol">✉</span>
-            </a>
-
-            <a href="mailto:info.marcusvance095@gmail.com" aria-label="Email the team" title="Email the team">
-              <span class="social-symbol">✉</span>
-            </a>
+            <a href="https://www.tiktok.com/@nightleaf.film" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok">♪</a>
+            <a href="https://x.com/NIGHTLEAFFILM" target="_blank" rel="noopener noreferrer" aria-label="X" title="X">𝕏</a>
+            <a href="https://web.facebook.com/profile.php?id=61596232022376" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">f</a>
+            <a href="https://www.youtube.com/channel/UCmuXEZslzyZB_QgDQKiCpJQ" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube">▶</a>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- FOOTER -->
   <footer class="footer">
     <a href="#home" class="logo">NIGHTLEAF <span>FILM</span></a>
     <p>WHERE STORIES FIND THEIR CINEMATIC VOICE.</p>
     <span>© <span id="year"></span> NIGHTLEAF FILM. ALL RIGHTS RESERVED.</span>
   </footer>
 
-  <!-- WELCOME SCREEN TIMING -->
-  <script>
-    window.addEventListener("load", function () {
-      const welcome = document.getElementById("welcomeScreen");
-
-      if (welcome) {
-        setTimeout(function () {
-          welcome.classList.add("hide");
-
-          setTimeout(function () {
-            welcome.remove();
-          }, 1100);
-        }, 5000);
-      }
-    });
-  </script>
-
-  <script src="script.js"></script>
+  <script src="script.js" defer></script>
 </body>
 </html>
