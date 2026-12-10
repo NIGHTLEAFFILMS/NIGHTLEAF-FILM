@@ -169,12 +169,12 @@ iframe {
   letter-spacing: 0.2em;
 }
 
-.welcome-content h1 {
+.welcome-content h2 {
   font: 500 clamp(2.8rem, 7vw, 5rem)/1.05 var(--font-heading);
   margin: 20px 0;
 }
 
-.welcome-content h1 span {
+.welcome-content h2 span {
   display: block;
   color: var(--gold-light);
 }
