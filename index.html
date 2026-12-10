@@ -57,6 +57,7 @@
         <a href="book-marketing.html">Book Marketing</a>
         <a href="portfolio.html">Portfolio</a>
         <a href="pricing.html">Pricing</a>
+        <a href="#client-reviews">Reviews</a>
         <a href="#about">About</a>
         <a class="nav-cta" href="#contact">Let's Talk <span>↗</span></a>
       </nav>
@@ -483,6 +484,10 @@
             </div>
           </article>
         </div>
+        <div class="testimonial-review-cta">
+          <p>Have we created a trailer for your book?</p>
+          <a class="button button-outline" href="#client-reviews">Leave an author review <span>↗</span></a>
+        </div>
       </div>
     </section>
 
@@ -492,15 +497,21 @@
           <span class="eyebrow">08 / SHARE YOUR EXPERIENCE</span>
           <h2>Your words<br><em>matter to us.</em></h2>
           <p>
-            Have worked with NIGHTLEAF FILM? Share your experience.
-            Reviews are checked before they appear on the website.
+            Have worked with NIGHTLEAF FILM? Share your experience and help other authors understand what it is like to work with us.
+            Every submission is reviewed by the studio before it is published.
           </p>
+          <div class="approved-reviews-panel">
+            <span class="eyebrow">APPROVED AUTHOR REVIEWS</span>
+            <div id="approvedReviews" class="approved-reviews-list" aria-live="polite">
+              <p class="reviews-empty">Author reviews will appear here after approval.</p>
+            </div>
+          </div>
         </div>
 
         <form class="review-form reveal" id="reviewForm">
           <div class="form-heading">
             <h3>Leave a review</h3>
-            <p>Tell other authors about your experience.</p>
+            <p>Your review is sent privately to NIGHTLEAF FILM first. Approved reviews are then shown on this page.</p>
           </div>
           <label for="reviewName">Your name</label>
           <input type="text" id="reviewName" name="author_name" required maxlength="100" placeholder="Your name">
