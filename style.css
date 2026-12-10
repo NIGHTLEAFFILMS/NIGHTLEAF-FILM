@@ -1732,3 +1732,63 @@ textarea {
     transform: none;
   }
 }
+
+
+/* Author review invitation and approved review display */
+.testimonial-review-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 34px auto 0;
+  text-align: center;
+}
+.testimonial-review-cta p {
+  color: var(--muted);
+  font-size: .82rem;
+}
+.approved-reviews-panel {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+.approved-reviews-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 14px;
+}
+.approved-review-card {
+  padding: 18px 20px;
+  border: 1px solid var(--line);
+  background: rgba(16, 29, 19, .58);
+}
+.approved-review-stars {
+  color: var(--gold-light);
+  letter-spacing: .12em;
+  font-size: .8rem;
+}
+.approved-review-text {
+  margin: 10px 0;
+  color: var(--white);
+  font: 500 1.08rem/1.55 var(--font-heading);
+}
+.approved-review-author {
+  display: block;
+  color: var(--white);
+  font-size: .78rem;
+}
+.approved-review-book {
+  display: block;
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: .7rem;
+}
+.reviews-empty {
+  color: var(--muted);
+  font-size: .78rem;
+}
+@media (max-width: 620px) {
+  .testimonial-review-cta { align-items: stretch; flex-direction: column; }
+  .testimonial-review-cta .button { width: 100%; }
+}
