@@ -339,9 +339,8 @@ document.addEventListener("DOMContentLoaded", () => {
     try {
       const { data, error } = await supabase
         .from("client_reviews")
-        .select("author_name, book_title, rating, review_text, created_at")
-        .eq("status", "approved")
-        .order("created_at", { ascending: false });
+        .select("author_name, book_title, rating, review_text")
+        .eq("status", "approved");
 
       if (error) {
         throw error;
