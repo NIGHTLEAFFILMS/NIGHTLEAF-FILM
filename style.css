@@ -1792,3 +1792,73 @@ textarea {
   .testimonial-review-cta { align-items: stretch; flex-direction: column; }
   .testimonial-review-cta .button { width: 100%; }
 }
+
+
+/* Studio team */
+.team-section {
+  padding-top: 35px;
+  background: linear-gradient(180deg, rgba(16, 29, 19, 0.34), transparent);
+}
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 360px));
+  gap: 18px;
+}
+.team-card {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  min-height: 150px;
+  padding: 27px;
+  border: 1px solid var(--line);
+  background: linear-gradient(145deg, rgba(20, 35, 25, 0.88), rgba(9, 18, 11, 0.82));
+}
+.team-monogram {
+  display: grid;
+  place-items: center;
+  flex: 0 0 62px;
+  width: 62px;
+  height: 62px;
+  border: 1px solid rgba(201, 168, 92, 0.55);
+  color: var(--gold-light);
+  font: 500 1.65rem var(--font-heading);
+  background: rgba(201, 168, 92, 0.06);
+}
+.team-role {
+  color: var(--gold-light);
+  font-size: 0.59rem;
+  font-weight: 600;
+  letter-spacing: 0.17em;
+}
+.team-member-details h3 {
+  margin: 5px 0 8px;
+  color: var(--white);
+  font: 600 1.55rem/1.1 var(--font-heading);
+}
+.team-email {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 0.73rem;
+  overflow-wrap: anywhere;
+  transition: color 0.25s ease;
+}
+.team-email i {
+  color: var(--gold);
+}
+.team-email:hover {
+  color: var(--gold-light);
+}
+@media (max-width: 420px) {
+  .team-card {
+    align-items: flex-start;
+    gap: 15px;
+    padding: 21px 17px;
+  }
+  .team-monogram {
+    flex-basis: 52px;
+    width: 52px;
+    height: 52px;
+  }
+}
