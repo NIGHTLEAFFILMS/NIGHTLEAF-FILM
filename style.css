@@ -732,25 +732,30 @@ h2 em {
 .genre-water span {
   position: absolute;
   left: var(--bubble-x);
-  bottom: -70px;
-  display: inline-flex;
+  bottom: -150px;
+  display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 54px;
-  max-width: 190px;
-  padding: 12px 22px;
-  border: 1px solid rgba(190, 220, 194, 0.48);
-  border-radius: 999px;
+  width: 142px;
+  height: 142px;
+  padding: 18px;
+  border: 1px solid rgba(205, 231, 211, 0.58);
+  border-radius: 50%;
   color: #f1f2e8;
-  white-space: nowrap;
-  font: 500 0.78rem/1.2 var(--font-body);
+  text-align: center;
+  white-space: normal;
+  font: 500 0.78rem/1.35 var(--font-body);
   letter-spacing: 0.025em;
   background:
-    radial-gradient(circle at 28% 18%, rgba(255, 255, 255, 0.3), transparent 24%),
-    radial-gradient(ellipse at 50% 120%, rgba(53, 113, 82, 0.58), rgba(20, 54, 39, 0.78) 58%, rgba(11, 28, 20, 0.88));
-  box-shadow: inset 0 1px 10px rgba(255,255,255,0.08), 0 0 22px rgba(107, 164, 127, 0.12);
+    radial-gradient(circle at 30% 22%, rgba(255, 255, 255, 0.42), transparent 18%),
+    radial-gradient(circle at 68% 76%, rgba(90, 151, 113, 0.22), transparent 38%),
+    radial-gradient(circle at 42% 40%, rgba(38, 91, 63, 0.72), rgba(13, 37, 25, 0.9) 72%);
+  box-shadow:
+    inset 8px 8px 20px rgba(255,255,255,0.08),
+    inset -8px -10px 22px rgba(0,0,0,0.22),
+    0 0 28px rgba(107, 164, 127, 0.2);
   opacity: 0;
-  transform: translate3d(-50%, 0, 0) scale(0.72);
+  transform: translate3d(-50%, 0, 0) scale(0.35);
   animation: genre-rise 3.55s ease-in-out var(--bubble-delay) infinite;
   will-change: transform, opacity;
 }
@@ -758,32 +763,36 @@ h2 em {
 .genre-water span::after {
   content: "";
   position: absolute;
-  top: 7px;
-  left: 18px;
-  width: 6px;
-  height: 6px;
+  top: 22px;
+  left: 30px;
+  width: 13px;
+  height: 13px;
   border-radius: 50%;
-  background: rgba(255,255,255,0.72);
-  box-shadow: 0 0 8px rgba(255,255,255,0.45);
+  background: rgba(255,255,255,0.8);
+  filter: blur(1px);
+  box-shadow: 0 0 12px rgba(255,255,255,0.55);
 }
 
 @keyframes genre-rise {
-  0% { opacity: 0; transform: translate3d(-50%, 30px, 0) scale(0.65); }
-  12% { opacity: 0.92; }
-  48% { opacity: 1; transform: translate3d(calc(-50% + 13px), -145px, 0) scale(1.04); }
-  86% { opacity: 0.88; }
-  100% { opacity: 0; transform: translate3d(calc(-50% - 10px), -430px, 0) scale(0.82); }
+  0% { opacity: 0; transform: translate3d(-50%, 24px, 0) scale(0.35); }
+  12% { opacity: 0.96; transform: translate3d(-50%, 0, 0) scale(0.82); }
+  48% { opacity: 1; transform: translate3d(calc(-50% + 16px), -180px, 0) scale(1.04); }
+  84% { opacity: 0.9; }
+  100% { opacity: 0; transform: translate3d(calc(-50% - 12px), -520px, 0) scale(0.78); }
 }
 
 @media (max-width: 650px) {
   .genre-water { height: 320px; }
-  .genre-water span { min-height: 48px; padding: 10px 17px; font-size: 0.69rem; }
+  .genre-water span { width: 112px; height: 112px; padding: 14px; font-size: 0.68rem; }
+  .genre-water span::after { top: 17px; left: 23px; width: 10px; height: 10px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .genre-water span { animation: none; opacity: 1; position: relative; left: auto; bottom: auto; margin: 8px; transform: none; }
   .genre-water { height: auto; min-height: 0; display: flex; flex-wrap: wrap; justify-content: center; padding: 20px 0; }
-}/* Process */
+}
+
+/* Process */
 
 .process-grid {
   display: grid;
