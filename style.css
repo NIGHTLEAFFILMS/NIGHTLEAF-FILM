@@ -81,14 +81,135 @@ iframe {
 .site-background {
   position: fixed;
   inset: 0;
-  z-index: -1;
+  z-index: 0;
   overflow: hidden;
   pointer-events: none;
+  isolation: isolate;
   background:
-    radial-gradient(ellipse at 15% 10%, rgba(39, 74, 45, 0.19), transparent 38%),
-    radial-gradient(ellipse at 90% 65%, rgba(104, 79, 35, 0.10), transparent 35%),
-    var(--bg);
+    radial-gradient(ellipse at 18% 12%, rgba(39, 94, 58, 0.28), transparent 42%),
+    radial-gradient(ellipse at 88% 58%, rgba(132, 93, 36, 0.16), transparent 38%),
+    linear-gradient(155deg, #061009 0%, #0a1b11 48%, #030906 100%);
 }
+.site-background::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  background: linear-gradient(180deg, rgba(3, 8, 5, .10), rgba(3, 8, 5, .18) 52%, rgba(2, 7, 5, .68));
+}
+.cinematic-lights {
+  position: absolute;
+  inset: -25%;
+  z-index: 1;
+  overflow: hidden;
+  filter: blur(15px);
+  opacity: .72;
+}
+.light-beam {
+  position: absolute;
+  top: -35%;
+  width: 24%;
+  height: 150%;
+  transform-origin: 50% 0;
+  mix-blend-mode: screen;
+  filter: blur(22px);
+}
+.beam-one {
+  left: 10%;
+  background: linear-gradient(180deg, rgba(213, 177, 91, .25), rgba(213, 177, 91, .035) 55%, transparent);
+  clip-path: polygon(38% 0, 62% 0, 100% 100%, 0 100%);
+  animation: beam-sweep-one 24s ease-in-out infinite alternate;
+}
+.beam-two {
+  left: 43%;
+  width: 30%;
+  background: linear-gradient(180deg, rgba(83, 168, 111, .22), rgba(83, 168, 111, .025) 60%, transparent);
+  clip-path: polygon(42% 0, 58% 0, 100% 100%, 0 100%);
+  animation: beam-sweep-two 31s ease-in-out infinite alternate;
+}
+.beam-three {
+  right: 4%;
+  width: 20%;
+  background: linear-gradient(180deg, rgba(235, 194, 111, .22), rgba(235, 194, 111, .025) 58%, transparent);
+  clip-path: polygon(35% 0, 65% 0, 100% 100%, 0 100%);
+  animation: beam-sweep-three 27s ease-in-out infinite alternate;
+}
+.water-atmosphere {
+  position: absolute;
+  z-index: 2;
+  left: -12%;
+  right: -12%;
+  bottom: -3%;
+  height: 34%;
+  overflow: hidden;
+  opacity: .78;
+  transform: perspective(700px) rotateX(9deg);
+  transform-origin: bottom;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(70, 153, 115, .22), transparent 64%),
+    repeating-linear-gradient(174deg, transparent 0 13px, rgba(177, 220, 187, .035) 14px, transparent 17px),
+    linear-gradient(180deg, rgba(9, 48, 34, .08), rgba(3, 17, 13, .74));
+  -webkit-mask-image: linear-gradient(180deg, transparent, #000 22%, #000);
+  mask-image: linear-gradient(180deg, transparent, #000 22%, #000);
+}
+.water-sheen {
+  position: absolute;
+  inset: -40% -20%;
+  background:
+    repeating-radial-gradient(ellipse at 52% 48%, transparent 0 26px, rgba(199, 227, 196, .12) 28px, transparent 32px, transparent 58px),
+    linear-gradient(105deg, transparent 25%, rgba(219, 180, 100, .12) 43%, transparent 58%);
+  background-size: 100% 100%, 220% 100%;
+  animation: water-drift 19s linear infinite;
+}
+.water-caustics {
+  position: absolute;
+  inset: 0;
+  background:
+    repeating-linear-gradient(96deg, transparent 0 38px, rgba(208, 180, 112, .09) 40px, transparent 46px),
+    radial-gradient(ellipse at 30% 25%, rgba(92, 185, 139, .16), transparent 34%),
+    radial-gradient(ellipse at 76% 48%, rgba(222, 181, 98, .14), transparent 30%);
+  background-size: 180% 100%, 100% 100%, 100% 100%;
+  animation: caustic-shimmer 13s ease-in-out infinite alternate;
+}
+.water-ripple {
+  position: absolute;
+  width: 180px;
+  height: 48px;
+  border: 1px solid rgba(209, 226, 191, .22);
+  border-radius: 50%;
+  box-shadow: 0 0 18px rgba(93, 170, 130, .12), inset 0 0 15px rgba(213, 188, 123, .08);
+  animation: ripple-expand 8s ease-out infinite;
+}
+.ripple-one { left: 18%; top: 34%; }
+.ripple-two { left: 57%; top: 52%; animation-delay: -3s; transform: scale(.7); }
+.ripple-three { left: 82%; top: 26%; animation-delay: -5.5s; transform: scale(.55); }
+@keyframes beam-sweep-one {
+  0% { transform: translateX(-12%) rotate(-17deg); opacity: .45; }
+  100% { transform: translateX(38%) rotate(13deg); opacity: .9; }
+}
+@keyframes beam-sweep-two {
+  0% { transform: translateX(25%) rotate(12deg); opacity: .35; }
+  100% { transform: translateX(-30%) rotate(-10deg); opacity: .8; }
+}
+@keyframes beam-sweep-three {
+  0% { transform: translateX(20%) rotate(14deg); opacity: .35; }
+  100% { transform: translateX(-32%) rotate(-13deg); opacity: .85; }
+}
+@keyframes water-drift {
+  0% { transform: translate3d(-3%, 2%, 0) rotate(-2deg); }
+  50% { transform: translate3d(3%, -2%, 0) rotate(2deg); }
+  100% { transform: translate3d(-3%, 2%, 0) rotate(-2deg); }
+}
+@keyframes caustic-shimmer {
+  0% { background-position: 0 0, 0 0, 100% 0; opacity: .45; }
+  100% { background-position: 100% 0, 25% 10%, 0 0; opacity: .9; }
+}
+@keyframes ripple-expand {
+  0% { opacity: 0; transform: scale(.55); }
+  25% { opacity: .55; }
+  100% { opacity: 0; transform: scale(1.75); }
+}
+
 
 .stars {
   position: absolute;
@@ -1939,4 +2060,13 @@ textarea {
     width: 52px;
     height: 52px;
   }
+}
+
+
+/* Cinematic water and moving light background */
+@media (prefers-reduced-motion: reduce) {
+  .site-background .light-beam,
+  .site-background .water-sheen,
+  .site-background .water-caustics,
+  .site-background .water-ripple { animation: none !important; }
 }
