@@ -2237,3 +2237,19 @@ textarea {
 @keyframes spark-pulse{0%,100%{opacity:.25;scale:.7}50%{opacity:1;scale:1.5}}
 @media(max-width:650px){.cinema-books{width:48%;height:17%;opacity:.5}.cinema-film{width:120%;height:15%;opacity:.42}.cinema-beams{inset:-10% -22% 22%}.cinema-beams i{filter:blur(17px)}}
 @media(prefers-reduced-motion:reduce){.nightleaf-cinema *{animation:none!important}}
+
+
+/* NIGHTLEAF FILM — refined background balance */
+.nightleaf-cinema::before {
+  background:
+    linear-gradient(180deg,rgba(1,8,5,.38),rgba(1,12,8,.50) 48%,rgba(1,8,5,.72)),
+    url("./assets/Enchanted%20Golden%20Film%20Library.png") center 48%/cover no-repeat;
+}
+.cinema-film { opacity:.13 !important; filter:blur(1.5px); }
+.cinema-books { opacity:.38; }
+.cinema-beams { opacity:.58; }
+.cinema-sparks i { box-shadow:0 0 6px 2px rgba(255,196,93,.32); }
+@media(max-width:650px){
+  .nightleaf-cinema::before { background-position:center center; }
+  .cinema-film { opacity:.08 !important; }
+}
