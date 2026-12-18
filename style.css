@@ -2253,3 +2253,67 @@ textarea {
   .nightleaf-cinema::before { background-position:center center; }
   .cinema-film { opacity:.08 !important; }
 }
+
+
+/* NIGHTLEAF FILM — floating water, bold bubbles and sparkling stars */
+.site-background { background:#031a20 !important; }
+.nightleaf-cinema.water-world {
+  background:
+    radial-gradient(ellipse at 50% 112%,rgba(23,177,181,.30),transparent 48%),
+    radial-gradient(ellipse at 8% 28%,rgba(12,112,130,.24),transparent 42%),
+    radial-gradient(ellipse at 88% 18%,rgba(12,94,111,.22),transparent 40%),
+    linear-gradient(160deg,#031319 0%,#062a31 48%,#03151d 100%);
+}
+.nightleaf-cinema.water-world::before {
+  content:""; position:absolute; inset:-4%; z-index:0;
+  background:
+    radial-gradient(ellipse at 20% 85%,rgba(48,220,217,.12),transparent 30%),
+    radial-gradient(ellipse at 78% 70%,rgba(29,165,192,.13),transparent 34%),
+    repeating-radial-gradient(ellipse at 50% 110%,transparent 0 34px,rgba(114,239,236,.055) 36px 38px,transparent 40px 72px);
+  animation:water-world-drift 24s ease-in-out infinite alternate;
+}
+.water-current {position:absolute;inset:-20%;z-index:0;opacity:.65;filter:blur(18px);
+ background:conic-gradient(from 15deg at 50% 50%,transparent 0 18%,rgba(34,191,198,.12) 24%,transparent 38%,rgba(77,223,215,.11) 51%,transparent 66%,rgba(22,128,158,.14) 80%,transparent 92%);
+ animation:water-current-turn 38s linear infinite;}
+.water-splash {position:absolute;z-index:1;width:48vw;height:48vw;max-width:680px;max-height:680px;border-radius:50%;opacity:.42;filter:blur(2px);
+ background:radial-gradient(ellipse at center,transparent 0 32%,rgba(120,246,243,.10) 33%,transparent 34% 43%,rgba(117,240,239,.22) 44%,transparent 45% 54%,rgba(70,194,211,.14) 55%,transparent 56%);
+}
+.splash-left{left:-19%;bottom:-28%;transform:rotate(-22deg);animation:splash-pulse 11s ease-in-out infinite alternate}
+.splash-right{right:-19%;top:-30%;transform:rotate(24deg);animation:splash-pulse 14s -5s ease-in-out infinite alternate}
+.water-bubbles{position:absolute;inset:0;z-index:2;overflow:hidden}
+.water-bubbles i{position:absolute;bottom:-15%;left:var(--x);width:var(--size);height:var(--size);border-radius:50%;
+ border:1px solid rgba(181,255,252,.62);
+ background:radial-gradient(circle at 30% 24%,rgba(255,255,255,.92) 0 3%,rgba(172,255,251,.48) 5%,rgba(48,190,203,.12) 28%,rgba(5,54,68,.08) 68%,rgba(180,255,255,.25) 100%);
+ box-shadow:inset -8px -10px 18px rgba(0,35,48,.22),inset 5px 5px 12px rgba(255,255,255,.20),0 0 20px rgba(83,229,231,.16);
+ animation:bubble-rise var(--duration) linear var(--delay) infinite;
+}
+.water-bubbles i:nth-child(1){--x:5%;--size:42px;--duration:19s;--delay:-7s}
+.water-bubbles i:nth-child(2){--x:13%;--size:17px;--duration:13s;--delay:-2s}
+.water-bubbles i:nth-child(3){--x:21%;--size:68px;--duration:25s;--delay:-16s}
+.water-bubbles i:nth-child(4){--x:29%;--size:25px;--duration:16s;--delay:-9s}
+.water-bubbles i:nth-child(5){--x:37%;--size:50px;--duration:22s;--delay:-4s}
+.water-bubbles i:nth-child(6){--x:45%;--size:14px;--duration:12s;--delay:-8s}
+.water-bubbles i:nth-child(7){--x:53%;--size:82px;--duration:28s;--delay:-19s}
+.water-bubbles i:nth-child(8){--x:61%;--size:31px;--duration:17s;--delay:-5s}
+.water-bubbles i:nth-child(9){--x:69%;--size:56px;--duration:23s;--delay:-13s}
+.water-bubbles i:nth-child(10){--x:77%;--size:19px;--duration:14s;--delay:-3s}
+.water-bubbles i:nth-child(11){--x:85%;--size:72px;--duration:27s;--delay:-18s}
+.water-bubbles i:nth-child(12){--x:93%;--size:35px;--duration:18s;--delay:-10s}
+.water-bubbles i:nth-child(13){--x:17%;--size:11px;--duration:10s;--delay:-6s}
+.water-bubbles i:nth-child(14){--x:33%;--size:13px;--duration:11s;--delay:-1s}
+.water-bubbles i:nth-child(15){--x:72%;--size:12px;--duration:10s;--delay:-7s}
+.water-bubbles i:nth-child(16){--x:89%;--size:15px;--duration:12s;--delay:-4s}
+.water-bubbles i:nth-child(17){--x:57%;--size:23px;--duration:15s;--delay:-11s}
+.water-bubbles i:nth-child(18){--x:3%;--size:22px;--duration:16s;--delay:-12s}
+.cinema-sparks{position:absolute;inset:0;z-index:3;pointer-events:none}
+.cinema-sparks i{position:absolute;left:var(--x);top:var(--y);width:var(--s);height:var(--s);border-radius:50%;
+ background:#e9ffff;box-shadow:0 0 5px 2px rgba(190,255,255,.85),0 0 17px 5px rgba(72,226,235,.48);
+ animation:star-glint var(--t) ease-in-out var(--d) infinite}
+.cinema-sparks i::after{content:"";position:absolute;left:50%;top:50%;width:2px;height:22px;transform:translate(-50%,-50%);background:linear-gradient(transparent,rgba(225,255,255,.85),transparent);filter:blur(.4px)}
+@keyframes bubble-rise{0%{translate:0 0;scale:.72;opacity:0}8%{opacity:.8}50%{translate:28px -55vh;scale:1.05}92%{opacity:.65}100%{translate:-14px -125vh;scale:.86;opacity:0}}
+@keyframes star-glint{0%,100%{opacity:.25;scale:.65}50%{opacity:1;scale:1.5}}
+@keyframes water-world-drift{from{transform:translate3d(-1%,1%,0) scale(1)}to{transform:translate3d(1%,-1%,0) scale(1.08)}}
+@keyframes water-current-turn{to{transform:rotate(360deg)}}
+@keyframes splash-pulse{from{scale:.92;opacity:.22}to{scale:1.08;opacity:.5}}
+@media(max-width:650px){.water-bubbles i:nth-child(3n){width:calc(var(--size)*.72);height:calc(var(--size)*.72)}.water-splash{width:78vw;height:78vw;opacity:.3}}
+@media(prefers-reduced-motion:reduce){.water-world *{animation:none!important}}
