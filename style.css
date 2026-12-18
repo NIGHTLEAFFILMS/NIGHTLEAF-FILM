@@ -2070,3 +2070,73 @@ textarea {
   .site-background .water-caustics,
   .site-background .water-ripple { animation: none !important; }
 }
+
+
+/* Living cinematic atmosphere: drifting mist, floating glints and deeper water */
+.ambient-mist {
+  position:absolute; inset:-12%; z-index:1; overflow:hidden; pointer-events:none;
+  opacity:.58; filter:blur(34px); mix-blend-mode:screen;
+}
+.ambient-mist span {
+  position:absolute; width:48vw; height:22vw; min-height:170px; border-radius:50%;
+  background:radial-gradient(ellipse, rgba(88,156,119,.17), rgba(65,116,91,.07) 42%, transparent 72%);
+  animation: mist-drift 34s ease-in-out infinite alternate;
+}
+.ambient-mist span:nth-child(1){left:-8%;top:18%}
+.ambient-mist span:nth-child(2){right:-12%;top:42%;animation-delay:-13s;background:radial-gradient(ellipse,rgba(208,171,100,.13),rgba(77,128,95,.06) 44%,transparent 72%)}
+.ambient-mist span:nth-child(3){left:28%;bottom:-8%;animation-delay:-22s}
+@keyframes mist-drift {
+  0%{transform:translate3d(-5%,8%,0) scale(.85)}
+  50%{transform:translate3d(8%,-5%,0) scale(1.15)}
+  100%{transform:translate3d(-3%,4%,0) scale(.95)}
+}
+.light-particles {position:absolute;inset:0;z-index:3;overflow:hidden;pointer-events:none}
+.light-particles i {
+  position:absolute;left:var(--x);bottom:-12px;width:var(--s);height:var(--s);border-radius:50%;
+  background:rgba(225,204,145,.85);box-shadow:0 0 9px 2px rgba(211,190,125,.28);
+  opacity:0;animation:particle-rise var(--t) linear var(--d) infinite;
+}
+.light-particles i:nth-child(1){--x:8%;--s:2px;--t:17s;--d:-4s}
+.light-particles i:nth-child(2){--x:19%;--s:3px;--t:22s;--d:-12s}
+.light-particles i:nth-child(3){--x:31%;--s:2px;--t:19s;--d:-8s}
+.light-particles i:nth-child(4){--x:43%;--s:4px;--t:25s;--d:-17s}
+.light-particles i:nth-child(5){--x:54%;--s:2px;--t:18s;--d:-6s}
+.light-particles i:nth-child(6){--x:66%;--s:3px;--t:23s;--d:-14s}
+.light-particles i:nth-child(7){--x:78%;--s:2px;--t:20s;--d:-10s}
+.light-particles i:nth-child(8){--x:91%;--s:3px;--t:24s;--d:-19s}
+.light-particles i:nth-child(9){--x:14%;--s:2px;--t:26s;--d:-21s}
+.light-particles i:nth-child(10){--x:37%;--s:3px;--t:21s;--d:-3s}
+.light-particles i:nth-child(11){--x:72%;--s:2px;--t:27s;--d:-16s}
+.light-particles i:nth-child(12){--x:85%;--s:4px;--t:19s;--d:-9s}
+@keyframes particle-rise {
+  0%{transform:translate3d(0,0,0) scale(.5);opacity:0}
+  12%{opacity:.65}
+  75%{opacity:.35}
+  100%{transform:translate3d(35px,-105vh,0) scale(1.25);opacity:0}
+}
+.water-depth {
+  position:absolute;z-index:2;left:-10%;right:-10%;bottom:-9%;height:52%;
+  pointer-events:none;opacity:.42;filter:blur(1px);
+  transform:perspective(850px) rotateX(12deg);transform-origin:bottom;
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(84,166,131,.13),transparent 62%),
+    repeating-linear-gradient(168deg,transparent 0 24px,rgba(166,211,187,.045) 25px,transparent 29px),
+    linear-gradient(180deg,transparent,rgba(3,20,15,.28));
+  -webkit-mask-image:linear-gradient(180deg,transparent,#000 24%,#000);
+  mask-image:linear-gradient(180deg,transparent,#000 24%,#000);
+}
+.water-depth span {
+  position:absolute;left:-20%;width:140%;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(198,222,188,.18),rgba(222,187,119,.12),transparent);
+  animation:water-current 18s ease-in-out infinite alternate;
+}
+.water-depth span:nth-child(1){top:28%}
+.water-depth span:nth-child(2){top:53%;animation-delay:-7s;animation-duration:24s}
+.water-depth span:nth-child(3){top:76%;animation-delay:-13s;animation-duration:21s}
+@keyframes water-current {
+  from{transform:translateX(-8%) scaleX(.78);opacity:.25}
+  to{transform:translateX(9%) scaleX(1.12);opacity:.75}
+}
+@media (prefers-reduced-motion:reduce) {
+  .ambient-mist span,.light-particles i,.water-depth span{animation:none!important}
+}
