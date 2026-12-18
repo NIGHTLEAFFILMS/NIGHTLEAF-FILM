@@ -2184,12 +2184,18 @@ textarea {
 .site-background > .ocean-scene,
 .site-background > .hero-light-fan,
 .site-background > .water-atmosphere { opacity: 0 !important; }
-.nightleaf-cinema { position:absolute; inset:0; overflow:hidden; z-index:1; pointer-events:none;
+.nightleaf-cinema { position:absolute; inset:0; overflow:hidden; z-index:1; pointer-events:none; isolation:isolate;
   background:
    radial-gradient(ellipse at 12% 7%,rgba(255,206,112,.28),transparent 27%),
    radial-gradient(ellipse at 74% 35%,rgba(0,118,73,.35),transparent 43%),
    radial-gradient(ellipse at 47% 78%,rgba(8,75,49,.24),transparent 48%),
    linear-gradient(112deg,#020704 0%,#06150d 46%,#020805 100%); }
+.nightleaf-cinema::before { content:""; position:absolute; z-index:0; inset:-3%; pointer-events:none;
+ background:linear-gradient(180deg,rgba(1,8,5,.16),rgba(1,8,5,.34) 60%,rgba(1,8,5,.72)),url("./assets/Enchanted%20Golden%20Film%20Library.png") center 48%/cover no-repeat;
+ transform:scale(1.02); animation:cinema-art-drift 34s ease-in-out infinite alternate; }
+.nightleaf-cinema > * { position:relative; z-index:1; }
+@keyframes cinema-art-drift { from { transform:scale(1.02) translate3d(-.4%,0,0); } to { transform:scale(1.09) translate3d(.5%,-.4%,0); } }
+@media(max-width:650px){.nightleaf-cinema::before{background-position:center center;animation-duration:42s}}
 .cinema-nebula { position:absolute; inset:-15%; opacity:.8; filter:blur(34px);
  background: conic-gradient(from 210deg at 48% 48%,transparent 0 12%,rgba(18,119,74,.18) 18%,transparent 31%,rgba(191,139,54,.12) 44%,transparent 58%,rgba(13,99,63,.2) 72%,transparent 88%);
  animation: nebula-turn 42s ease-in-out infinite alternate; }
