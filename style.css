@@ -2140,3 +2140,34 @@ textarea {
 @media (prefers-reduced-motion:reduce) {
   .ambient-mist span,.light-particles i,.water-depth span{animation:none!important}
 }
+
+/* HIGH-VISIBILITY CINEMATIC OCEAN — layered waves and sweeping light */
+.site-background {background:radial-gradient(ellipse at 50% 38%,rgba(28,91,67,.36),transparent 48%),radial-gradient(ellipse at 8% 12%,rgba(30,110,73,.28),transparent 42%),radial-gradient(ellipse at 92% 22%,rgba(151,105,38,.24),transparent 40%),linear-gradient(180deg,#06130d 0%,#071b13 42%,#03100c 100%)}
+.site-background::after{background:linear-gradient(180deg,rgba(2,8,5,.02),rgba(2,8,5,.06) 40%,rgba(2,7,5,.34))}
+.cinematic-lights{opacity:1;filter:blur(9px)} .light-beam{filter:blur(12px)}
+.beam-one{background:linear-gradient(180deg,rgba(255,214,125,.55),rgba(255,199,96,.20) 48%,transparent)}
+.beam-two{background:linear-gradient(180deg,rgba(105,235,163,.48),rgba(71,202,139,.17) 52%,transparent)}
+.beam-three{background:linear-gradient(180deg,rgba(255,224,150,.5),rgba(232,177,82,.17) 54%,transparent)}
+.ocean-scene{position:absolute;z-index:2;left:-8%;right:-8%;bottom:-2%;height:57%;overflow:hidden;pointer-events:none;perspective:900px;background:linear-gradient(180deg,transparent,rgba(8,54,42,.12) 20%,rgba(4,35,29,.48));-webkit-mask-image:linear-gradient(180deg,transparent,#000 17%);mask-image:linear-gradient(180deg,transparent,#000 17%)}
+.ocean-horizon{position:absolute;left:0;right:0;top:13%;height:2px;background:linear-gradient(90deg,transparent,rgba(134,232,185,.35),rgba(255,218,142,.48),rgba(134,232,185,.28),transparent);box-shadow:0 0 28px 9px rgba(82,194,143,.16);animation:horizon-pulse 7s ease-in-out infinite alternate}
+.ocean-wave{position:absolute;left:-15%;width:130%;border-radius:48% 52% 0 0 / 22% 26% 0 0;transform-origin:50% 50%}
+.wave-back{top:25%;height:82%;background:radial-gradient(ellipse at 50% 0%,rgba(112,226,174,.26),transparent 54%),repeating-linear-gradient(174deg,transparent 0 25px,rgba(155,235,196,.17) 27px,rgba(6,59,47,.10) 31px,transparent 42px),linear-gradient(180deg,rgba(24,117,86,.34),rgba(2,25,21,.74));box-shadow:inset 0 12px 32px rgba(141,231,181,.13);animation:wave-roll-back 13s ease-in-out infinite alternate}
+.wave-middle{top:39%;height:76%;opacity:.88;background:repeating-linear-gradient(168deg,transparent 0 18px,rgba(183,228,194,.18) 20px,rgba(213,174,105,.12) 22px,transparent 34px),linear-gradient(180deg,rgba(20,100,75,.45),rgba(2,17,15,.88));box-shadow:inset 0 10px 24px rgba(194,233,199,.16);animation:wave-roll-mid 10s ease-in-out infinite alternate}
+.wave-front{top:56%;height:72%;opacity:.9;background:repeating-linear-gradient(176deg,transparent 0 13px,rgba(199,228,194,.19) 15px,rgba(220,185,120,.12) 17px,transparent 27px),linear-gradient(180deg,rgba(11,67,53,.56),rgba(1,10,9,.96));box-shadow:inset 0 8px 24px rgba(175,227,190,.13);animation:wave-roll-front 8s ease-in-out infinite alternate}
+.ocean-glints{position:absolute;inset:18% 0 0;background:repeating-linear-gradient(103deg,transparent 0 8%,rgba(236,208,145,.15) 8.2%,transparent 8.8%,transparent 17%),radial-gradient(ellipse at 36% 24%,rgba(132,237,185,.20),transparent 30%),radial-gradient(ellipse at 78% 43%,rgba(255,206,120,.18),transparent 27%);background-size:190% 100%,100% 100%,100% 100%;mix-blend-mode:screen;filter:blur(3px);animation:glints-slide 12s linear infinite alternate}
+.hero-light-fan{position:absolute;z-index:2;inset:-30% -10% 20%;pointer-events:none;opacity:.78;filter:blur(17px);mix-blend-mode:screen}
+.hero-light-fan span{position:absolute;top:-8%;height:115%;width:17%;clip-path:polygon(42% 0,58% 0,100% 100%,0 100%);transform-origin:50% 0}
+.hero-light-fan span:nth-child(1){left:13%;background:linear-gradient(180deg,rgba(255,222,145,.42),transparent 82%);animation:fan-left 16s ease-in-out infinite alternate}
+.hero-light-fan span:nth-child(2){left:38%;width:22%;background:linear-gradient(180deg,rgba(97,240,168,.34),transparent 84%);animation:fan-center 19s ease-in-out infinite alternate}
+.hero-light-fan span:nth-child(3){right:24%;background:linear-gradient(180deg,rgba(255,206,111,.36),transparent 82%);animation:fan-right 17s ease-in-out infinite alternate}
+.hero-light-fan span:nth-child(4){right:5%;width:13%;background:linear-gradient(180deg,rgba(126,230,177,.30),transparent 82%);animation:fan-left 21s ease-in-out infinite alternate-reverse}
+@keyframes wave-roll-back{from{transform:translateX(-3%) translateY(1%) rotate(-2deg) scaleY(.92)}to{transform:translateX(3%) translateY(-2%) rotate(2deg) scaleY(1.08)}}
+@keyframes wave-roll-mid{from{transform:translateX(4%) translateY(0) rotate(1.5deg) scaleY(.94)}to{transform:translateX(-4%) translateY(-3%) rotate(-1.5deg) scaleY(1.06)}}
+@keyframes wave-roll-front{from{transform:translateX(-3%) translateY(2%) rotate(-1deg) scaleY(.96)}to{transform:translateX(3%) translateY(-2%) rotate(1deg) scaleY(1.04)}}
+@keyframes glints-slide{from{background-position:0 0,0 0,0 0}to{background-position:100% 0,0 0,0 0}}
+@keyframes horizon-pulse{from{opacity:.35;transform:scaleX(.82)}to{opacity:1;transform:scaleX(1.05)}}
+@keyframes fan-left{from{transform:translateX(-12vw) rotate(-12deg);opacity:.45}to{transform:translateX(12vw) rotate(12deg);opacity:1}}
+@keyframes fan-center{from{transform:translateX(10vw) rotate(9deg);opacity:.35}to{transform:translateX(-10vw) rotate(-9deg);opacity:.95}}
+@keyframes fan-right{from{transform:translateX(9vw) rotate(11deg);opacity:.35}to{transform:translateX(-12vw) rotate(-11deg);opacity:.9}}
+@media(max-width:650px){.ocean-scene{height:46%;left:-20%;right:-20%}.wave-back{top:26%}.wave-middle{top:42%}.wave-front{top:58%}.hero-light-fan{inset:-15% -25% 24%;opacity:.6}.light-beam{filter:blur(16px)}}
+@media(prefers-reduced-motion:reduce){.ocean-wave,.ocean-glints,.ocean-horizon,.hero-light-fan span{animation:none!important}}
